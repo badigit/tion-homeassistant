@@ -13,7 +13,7 @@ dev = [
     # homeassistant 2026.11.2, целевое ядро тестов. Для ядер < 2026.11 в
     # climate.py остаётся legacy fallback. Преемник закрытого
     # pytest-homeassistant-custom-component.
-    "pytest-homeassistant==2026.11.3",
+    "pytest-homeassistant==2026.12.0",
     "pytest-timeout>=2.3",
     "pytest-cov>=6",
     # Для scripts/make_brand.py — генерации значка интеграции.
